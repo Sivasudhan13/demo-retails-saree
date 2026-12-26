@@ -1,9 +1,9 @@
 export const BRAND = {
-  name: 'ARUVI',
+  name: 'Demo',
   estd: '1952',
   city: 'Kanchipuram',
   tagline: 'A saree website where everything behaves like cloth.',
-  copyright: '© 2026 ARUVI, Kanchipuram. Estd 1952. Demo brand.',
+  copyright: '© 2026 Demo, Kanchipuram. Estd 1952. Demo brand.',
 };
 
 export const COLORS = {

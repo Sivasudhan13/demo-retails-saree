@@ -1,7 +1,7 @@
 import React from 'react';
 import { X, Plus, Minus, Trash2, MapPin, Clock, Phone } from 'lucide-react';
 import { useShop } from '../store/shopStore';
-import { formatINR } from '../data/brand';
+import { formatINR, BRAND } from '../data/brand';
 import PillButton from './PillButton';
 
 // Pseudocode 19: One shared bag and wishlist drawer + Store Visit dialog.
@@ -153,7 +153,7 @@ export default function ShopDrawers() {
           <div
             className="store-modal"
             role="dialog"
-            aria-label="Visit the ARUVI Store"
+            aria-label={`Visit the ${BRAND.name} Store`}
             onClick={(e) => e.stopPropagation()}
           >
             <button
@@ -165,7 +165,7 @@ export default function ShopDrawers() {
               <X size={18} />
             </button>
             <div className="eyebrow">Kanchipuram Flagship · Estd 1952</div>
-            <h3>Visit the ARUVI House</h3>
+            <h3>Visit the {BRAND.name} House</h3>
             <p className="store-modal__lead">
               Step into our heritage weaving courtyard in Kanchipuram to feel the weight of pure
               mulberry and silver-core zari in person.

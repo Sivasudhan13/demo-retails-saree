@@ -1,6 +1,7 @@
 import React from 'react';
+import { BRAND } from '../data/brand';
 
-// Drawn ARUVI house crest (not typed text), matching screenshots 01-hero and 02-logo-silk.
+// Drawn house crest, matching screenshots 01-hero and 02-logo-silk.
 export default function AruviCrest({ className = '', size = 'md', stitched = false, progress = 1 }) {
   const dims =
     size === 'sm'
@@ -15,7 +16,7 @@ export default function AruviCrest({ className = '', size = 'md', stitched = fal
       width={dims.width}
       height={dims.height}
       className={className}
-      aria-label="ARUVI"
+      aria-label={BRAND.name}
       style={{ overflow: 'visible' }}
     >
       <defs>
@@ -46,23 +47,20 @@ export default function AruviCrest({ className = '', size = 'md', stitched = fal
         strokeOpacity={stitched ? Math.max(0, (progress - 0.45) / 0.4) : 0.75}
       />
 
-      {/* Custom flared ARUVI lettering */}
-      <g
+      {/* Custom flared brand lettering */}
+      <text
+        x="140"
+        y="74"
+        textAnchor="middle"
         fill="#f7ecd4"
         opacity={stitched ? Math.max(0, (progress - 0.5) / 0.35) : 1}
-        transform="translate(0, 2)"
+        fontFamily="'Cormorant Garamond', Georgia, serif"
+        fontWeight="700"
+        fontSize="54"
+        letterSpacing="5"
       >
-        {/* A */}
-        <path d="M52,75 L66,35 L73,35 L88,75 L80,75 L76,63 L63,63 L59,75 Z M65,57 L74,57 L69.5,43 Z" />
-        {/* R */}
-        <path d="M95,75 L95,35 L113,35 C122,35 127,40 127,47 C127,53 123,57 117,59 L129,75 L120,75 L110,60 L103,60 L103,75 Z M103,54 L112,54 C117,54 119,51 119,47.5 C119,43.5 117,41 112,41 L103,41 Z" />
-        {/* U */}
-        <path d="M137,35 L145,35 L145,59 C145,66 149,69 155,69 C161,69 165,66 165,59 L165,35 L173,35 L173,59 C173,70 166,76 155,76 C144,76 137,70 137,59 Z" />
-        {/* V */}
-        <path d="M181,35 L190,35 L201,66 L212,35 L220,35 L205,75 L197,75 Z" />
-        {/* I */}
-        <path d="M225,35 L234,35 L234,75 L225,75 Z" />
-      </g>
+        {BRAND.name.toUpperCase()}
+      </text>
     </svg>
   );
 }

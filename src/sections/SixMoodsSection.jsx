@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { MOODS } from '../data/sarees';
+import { BRAND } from '../data/brand';
 import { useStage } from '../engine/stage';
 import { drawSilkFold2D } from '../engine/silkShader';
 import { SareeWomanSVG } from '../components/DrapeArtwork';
@@ -164,7 +165,7 @@ export default function SixMoodsSection() {
     >
       <div className="moods-header">
         <div>
-          <div className="eyebrow">The ARUVI archive, since 1952</div>
+          <div className="eyebrow">The {BRAND.name} archive, since {BRAND.estd}</div>
           <h2 className="section-heading">
             Six moods. <span className="heading-shine">Timeless drapes.</span>
           </h2>

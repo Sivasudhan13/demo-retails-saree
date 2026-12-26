@@ -60,8 +60,8 @@ export default function FooterSection() {
       <canvas ref={canvasRef} className="footer-canvas" />
 
       <div className="footer-content">
-        {/* Giant gold stitched ARUVI wordmark */}
-        <svg viewBox="0 0 900 220" className="footer-wordmark" aria-label="ARUVI">
+        {/* Giant gold stitched wordmark */}
+        <svg viewBox="0 0 900 220" className="footer-wordmark" aria-label={BRAND.name}>
           <defs>
             <linearGradient id="footerGold" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stopColor="#f5db89" />
@@ -79,7 +79,7 @@ export default function FooterSection() {
             fontSize="210"
             letterSpacing="14"
           >
-            ARUVI
+            {BRAND.name.toUpperCase()}
           </text>
         </svg>
 

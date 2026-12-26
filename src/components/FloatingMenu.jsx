@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Heart, ShoppingBag, Menu, X } from 'lucide-react';
-import { SECTIONS } from '../data/brand';
+import { SECTIONS, BRAND } from '../data/brand';
 import { useShop } from '../store/shopStore';
 import AruviCrest from './AruviCrest';
 import PillButton from './PillButton';
@@ -81,7 +81,7 @@ export default function FloatingMenu() {
           type="button"
           className="floating-nav__logo"
           onClick={() => scrollTo('hero')}
-          aria-label="ARUVI Home"
+          aria-label={`${BRAND.name} Home`}
         >
           <AruviCrest size="sm" />
         </button>

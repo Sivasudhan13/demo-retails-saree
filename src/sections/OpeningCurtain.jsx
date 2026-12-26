@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import AruviCrest from '../components/AruviCrest';
+import { BRAND } from '../data/brand';
 import { drawSilkFold2D } from '../engine/silkShader';
 
 // Pseudocode 5 & 6: Stitched logo opening + falling red Kanjivaram silk that hides the transition.
@@ -78,7 +79,7 @@ export default function OpeningCurtain({ onDone }) {
       ctx.font = '700 22px "Cormorant Garamond", Georgia, serif';
       const yPos = canvas.height * 0.91;
       for (let x = 40; x < canvas.width; x += 260) {
-        ctx.fillText('◆   ARUVI   ◆', x, yPos);
+        ctx.fillText(`◆   ${BRAND.name.toUpperCase()}   ◆`, x, yPos);
       }
       ctx.restore();
       anim = requestAnimationFrame(render);
