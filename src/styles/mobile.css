@@ -1,0 +1,211 @@
+/* Prompt 17: Isolated phone layout so the laptop version cannot be harmed. */
+@media (max-width: 900px) {
+  .section-screen {
+    height: calc(100svh - var(--ribbon-h));
+    min-height: 540px;
+  }
+
+  /* Floating menu on phones: logo, wishlist, bag, and menu button */
+  .floating-nav__links,
+  .floating-nav__visit-desktop {
+    display: none;
+  }
+  .floating-nav__menu-btn {
+    display: inline-flex;
+  }
+  .mobile-menu-sheet {
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    background: rgba(24, 14, 14, 0.96);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .mobile-menu-sheet__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .mobile-menu-sheet__link {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 6px 14px;
+  }
+  .mobile-menu-sheet__link.is-active {
+    color: var(--light-gold);
+  }
+  .mobile-menu-sheet__cta {
+    margin-top: 14px;
+  }
+
+  /* Hero on phone: swatches in a column at the side, woman centered */
+  .hero-headline-wrap {
+    align-items: flex-start;
+    padding-top: 82px;
+  }
+  .hero-headline-col {
+    font-size: 2.3rem;
+  }
+  .hero-model-svg {
+    height: 70%;
+  }
+  .hero-left-panel {
+    left: 16px;
+    right: 16px;
+    bottom: 14px;
+    max-width: none;
+  }
+  .hero-copy {
+    display: none;
+  }
+  .hero-right-panel {
+    right: 14px;
+    bottom: 72px;
+    align-items: flex-end;
+  }
+  .hero-swatches-bar {
+    flex-direction: column;
+  }
+  .hero-swatches {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .hero-swatch {
+    width: 26px;
+    height: 26px;
+  }
+  .hero-arrow-btn {
+    display: none;
+  }
+  .hero-product-meta {
+    position: fixed;
+    left: 16px;
+    bottom: 108px;
+    text-align: left;
+    display: none;
+  }
+  .hero-section .hero-product-meta {
+    display: block;
+    position: static;
+    text-align: right;
+  }
+  .hero-product-name {
+    font-size: 18px;
+  }
+
+  /* Six Moods: horizontal swipeable row */
+  .moods-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .moods-sub {
+    text-align: left;
+  }
+  .moods-row {
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-bottom: 6px;
+  }
+  .mood-arch {
+    flex: 0 0 68vw;
+  }
+  .mood-arch.is-open {
+    flex: 0 0 74vw;
+  }
+
+  /* Try the Look on phone */
+  .look-section {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+    gap: 10px;
+  }
+  .look-pieces-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 6px;
+  }
+  .look-piece {
+    flex: 0 0 110px;
+  }
+
+  /* The Muse on phone */
+  .muse-panel {
+    width: 66vw;
+    height: 44vh;
+  }
+  .muse-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .muse-meta {
+    text-align: left;
+  }
+  .muse-meta__actions {
+    justify-content: flex-start;
+  }
+
+  /* Forever Saree on phone */
+  .arc-card {
+    width: 220px;
+    height: 300px;
+  }
+
+  /* The Rack on phone */
+  .rack-modal__card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .rack-modal__visual {
+    height: 190px;
+  }
+
+  /* Bridal on phone */
+  .bridal-left {
+    top: 76px;
+    left: 16px;
+    right: 16px;
+  }
+  .bridal-right {
+    top: auto;
+    bottom: 92px;
+    left: 16px;
+    right: 16px;
+  }
+  .bridal-lamps-row {
+    overflow-x: auto;
+    gap: 8px;
+  }
+  .brass-lamp {
+    flex: 0 0 52px;
+    height: 70px;
+  }
+
+  /* Loom on phone */
+  .loom-section {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+  .loom-right {
+    max-height: 240px;
+  }
+
+  /* Footer on phone */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .footer-newsletter {
+    grid-column: span 2;
+  }
+}
